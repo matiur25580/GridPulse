@@ -6,6 +6,10 @@
 
 GridPulse is a multi-tenant energy operations and intelligence platform for organizations managing facilities, electricity meters, renewable generation, tariffs, and flexible energy assets. It brings portfolio visibility, telemetry ingestion, explainable demand intelligence, tariff-aware scenario planning, sustainability reporting, invoice reconciliation, secure gateway integration, and incident operations into one workspace.
 
+> **Distinct product focus:** Energy Intelligence, Forecast Evaluation & Grid Flexibility Operations. GridPulse focuses on the portfolio intelligence and decision-support layer: explainable demand forecasts and backtesting, tariff and invoice analysis, renewable/flexibility scenarios, data-quality controls, secure integrations, and incident operations across multi-site energy portfolios.
+
+See [Product Positioning](docs/product-positioning.md) for the intended user, product boundary, and distinction from the other energy portfolio projects.
+
 > **Product status:** This repository contains a working full-stack implementation across the modules described below. Forecasting and optimization are transparent baseline models and advisory simulations—not autonomous controls or certified utility calculations. Automated alert evaluation is available through a configurable server-side worker, and incident email delivery uses a durable MongoDB outbox with a Resend adapter. A repeatable synthetic demonstration tenant and authenticated Playwright screenshot workflow make product evaluation reproducible. Vendor-specific utility connectors, formal compliance certification, and production-scale validation remain roadmap items. See the limitations section before interpreting modeled outputs.
 
 ## Contents
