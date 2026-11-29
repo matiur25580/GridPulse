@@ -96,7 +96,7 @@ test('forecast backtest excludes zero-actual days from MAPE but includes them in
   assert.equal(result.metrics.weightedAbsolutePercentageError, Number(expectedWape.toFixed(2)))
   assert.ok(result.metrics.maeKwh > 0)
   assert.ok(result.metrics.rmseKwh >= result.metrics.maeKwh)
-  assert.ok(Number.isFinite(result.metrics.meanErrorKwh)
+  assert.ok(Number.isFinite(result.metrics.meanErrorKwh))
 })
 
 test('forecast backtest predictions do not use the target day or later observations', () => {
